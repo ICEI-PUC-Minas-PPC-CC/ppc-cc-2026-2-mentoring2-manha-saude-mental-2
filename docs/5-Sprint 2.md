@@ -1,14 +1,19 @@
+## Link do Protótipo Navegável
+
+> **[Clique aqui para acessar o protótipo navegável no Figma](https://www.figma.com/make/9qak34QAUCJ4SeoTQRGnT7/Prot%C3%B3tipo-MoviMente?t=imEYxSn2X7zUmiek-20&fullscreen=1)**
+
 ## 🎥 Apresentação Visual e Navegação do Protótipo
 
 O vídeo abaixo demonstra a **navegação completa pelo aplicativo MoviMente**, evidenciando como a interface acolhedora e os fluxos de uso foram desenhados para resolver as dores mapeadas. Durante a demonstração, é possível compreender a finalidade de cada funcionalidade, como o usuário a acessa e como a solução se distancia de métricas rígidas de produtividade, priorizando o autocuidado no tempo de cada um.
 
 **O que você verá no vídeo:**
-*   **Fluxo de Metas Diárias:** A escolha de micro-atividades e a criação de metas personalizadas.
-*   **Check-in Emocional:** O registro de sentimentos e como o app acolhe o sentimento do usuário.
-*   **Acompanhamento sem Cobrança:** O calendário de conquistas que celebra o progresso sem punir a inatividade.
-*   **Personalização:** As configurações de perfil, lembretes gentis e acesso ao apoio profissional.
 
-> **[[Clique aqui para assistir ao vídeo de navegação completa do protótipo](https://drive.google.com/file/d/1cyNvQv3f1Xbe4QEme4dLZXlIvXz6ug9g/view?usp=drivesdk)]** 
+- **Fluxo de Metas Diárias:** A escolha de micro-atividades e a criação de metas personalizadas.
+- **Check-in Emocional:** O registro de sentimentos e como o app acolhe o sentimento do usuário.
+- **Acompanhamento sem Cobrança:** O calendário de conquistas que celebra o progresso sem punir a inatividade.
+- **Personalização:** As configurações de perfil, lembretes gentis e acesso ao apoio profissional.
+
+> **[Clique aqui para assistir ao vídeo de navegação completa do protótipo](https://drive.google.com/file/d/1cyNvQv3f1Xbe4QEme4dLZXlIvXz6ug9g/view?usp=drivesdk)** 
 
 ## Coerência entre Diagnóstico e Solução - Quadro
 
@@ -23,5 +28,5 @@ O vídeo abaixo demonstra a **navegação completa pelo aplicativo MoviMente**, 
 | **Cuidados éticos e limites frente ao sofrimento intenso:**<br>Relatos graves na pesquisa (não sair da cama, deixar de comer, dissociação) e diretriz da Psicologia de não substituir atendimento clínico. | **Orientações sobre apoio profissional:** apresentar informações que incentivem o usuário a procurar ajuda profissional quando necessário. | **Orientações sobre apoio profissional e limites do app:**<br>Seções dedicadas ao encaminhamento responsável e transparência sobre o escopo da ferramenta. | **Tela "Meu Perfil":**<br>Opções de menu *"Apoio Profissional — Encontre caminhos de acolhimento e ajuda"* e *"Sobre o Aplicativo — Conheça o MoviMente e seus limites"*. |
 
 ## UserFlow do Projeto - MoviMente 
-<img width="4500" height="2532" alt="image" src="https://github.com/user-attachments/assets/c46c9719-3691-448b-8f3a-19013afa2df6" />
 
+<img width="4500" height="2532" alt="image" src="https://github.com/user-attachments/assets/c46c9719-3691-448b-8f3a-19013afa2df6" />
