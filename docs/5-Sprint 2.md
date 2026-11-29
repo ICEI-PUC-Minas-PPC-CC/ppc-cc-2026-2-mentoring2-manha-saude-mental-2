@@ -1,3 +1,15 @@
+## 🎥 Apresentação Visual e Navegação do Protótipo
+
+O vídeo abaixo demonstra a **navegação completa pelo aplicativo MoviMente**, evidenciando como a interface acolhedora e os fluxos de uso foram desenhados para resolver as dores mapeadas. Durante a demonstração, é possível compreender a finalidade de cada funcionalidade, como o usuário a acessa e como a solução se distancia de métricas rígidas de produtividade, priorizando o autocuidado no tempo de cada um.
+
+**O que você verá no vídeo:**
+*   **Fluxo de Metas Diárias:** A escolha de micro-atividades e a criação de metas personalizadas.
+*   **Check-in Emocional:** O registro de sentimentos e como o app acolhe o sentimento do usuário.
+*   **Acompanhamento sem Cobrança:** O calendário de conquistas que celebra o progresso sem punir a inatividade.
+*   **Personalização:** As configurações de perfil, lembretes gentis e acesso ao apoio profissional.
+
+> **[[Clique aqui para assistir ao vídeo de navegação completa do protótipo](https://drive.google.com/file/d/1cyNvQv3f1Xbe4QEme4dLZXlIvXz6ug9g/view?usp=drivesdk)]** 
+
 ## Coerência entre Diagnóstico e Solução - Quadro
 
 | Necessidade Identificada na Pesquisa (Etapa 04) | Decisão Tomada pelo Grupo | Funcionalidade Proposta | Tela / Fluxo Correspondente no Protótipo |
